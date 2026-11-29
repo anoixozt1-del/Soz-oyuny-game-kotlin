@@ -53,7 +53,7 @@ class BackgroundView(c: Context) : View(c) {
             var x = 0f
             while (x <= fw + 8 * d) {
                 val u = x / fw
-                val y = fh * l[0] - fh * l[1] * (sin(u * l[2] * 3.14159 + l[3]) + 0.5 * sin(u * l[2] * 7.0 + l[3])).toFloat()
+                val y = (fh * l[0] - fh * l[1] * (sin(u * l[2] * 3.14159 + l[3]) + 0.5 * sin(u * l[2] * 7.0 + l[3]))).toFloat()
                 path.lineTo(x, y)
                 x += 4 * d
             }
